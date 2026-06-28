@@ -20,9 +20,6 @@ https://www.toolsz.co/json-preview
 
 https://www.toolsz.co
 
-## Screenshot
-
-(Add screenshot)
 
 ## Installation
 
